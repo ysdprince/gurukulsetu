@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 72" width="640" height="144" fill="none">
+  <g transform="translate(4, 4)">
+    
+    <!-- Setu (Bridge) Base Arch -->
+    <path d="M8 53 C16 45, 48 45, 56 53" stroke="#60A5FA" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M16 49.5 V54 M48 49.5 V54 M7 55.5 H57" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+    <!-- Open Book -->
+    <path d="M13 38 C20 35.5, 27.5 36.8, 32 40.5 C36.5 36.8, 44 35.5, 51 38 L49.5 47.5 C43.5 45.2, 36.8 46.2, 32 49 C27.2 46.2, 20.5 45.2, 14.5 47.5 Z"
+          fill="#1E293B" stroke="#93C5FD" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M32 40.5 V49" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+    <path d="M17.5 42.2 C22 41, 26.5 41.5, 29.5 43.2" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    <path d="M46.5 42.2 C42 41, 37.5 41.5, 34.5 43.2" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+    <!-- Knowledge Tree Trunk & Branches -->
+    <path d="M32 40.5 C32 34, 32 28, 32 21" stroke="#F8FAFC" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    <path d="M32 32 C28 28.5, 24 26.5, 20.5 23.5" stroke="#F8FAFC" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+    <path d="M32 30.5 C36 27.5, 40 25.5, 43.5 22.5" stroke="#F8FAFC" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+    <path d="M32 26 C29.5 23, 27.5 20, 26.5 17" stroke="#F8FAFC" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <path d="M32 26 C34.5 23, 36.5 20, 37.5 17" stroke="#F8FAFC" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+    <!-- Colorful Leaves Canopy (Royal Blue, Natural Green, Warm Orange, Gold) -->
+    <!-- Apex Gold Leaf -->
+    <path d="M32 7 C35 10.5, 35 15, 32 18 C29 15, 29 10.5, 32 7 Z" fill="#F5A623"/>
+    <!-- Upper Left Green Leaf -->
+    <path d="M23.5 10.5 C27 12.2, 28.2 16, 26.2 19 C22.8 17.5, 21.6 13.8, 23.5 10.5 Z" fill="#16A36A"/>
+    <!-- Upper Right Royal Blue Leaf -->
+    <path d="M40.5 10.5 C42.4 13.8, 41.2 17.5, 37.8 19 C35.8 16, 37 12.2, 40.5 10.5 Z" fill="#3155D9"/>
+    <!-- Mid Left Warm Orange Leaf -->
+    <path d="M14.5 17.5 C18.5 17.5, 21.5 20.2, 21 23.8 C17.2 23.8, 14.2 21, 14.5 17.5 Z" fill="#F97316"/>
+    <!-- Mid Right Natural Green Leaf -->
+    <path d="M49.5 17.5 C49.8 21, 46.8 23.8, 43 23.8 C42.5 20.2, 45.5 17.5, 49.5 17.5 Z" fill="#16A36A"/>
+    <!-- Lower Left Royal Blue Leaf -->
+    <path d="M14.5 27.2 C17.8 25.5, 21.5 26.8, 22.8 29.8 C19.5 31.2, 15.8 30, 14.5 27.2 Z" fill="#3155D9"/>
+    <!-- Lower Right Warm Orange Leaf -->
+    <path d="M49.5 27.2 C48.2 30, 44.5 31.2, 41.2 29.8 C42.5 26.8, 46.2 25.5, 49.5 27.2 Z" fill="#F97316"/>
+    <!-- Inner Accent Leaves -->
+    <circle cx="27.5" cy="23.5" r="2.6" fill="#F5A623"/>
+    <circle cx="36.5" cy="23.5" r="2.6" fill="#22C55E"/>
+  
+  </g>
+  <text x="78" y="37" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">GURUKUL<tspan fill="#F5A623">SETU</tspan></text>
+  <text x="79" y="55" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#CBD5E1">Centralized Admin Portal</text>
+</svg>

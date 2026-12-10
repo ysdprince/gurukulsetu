@@ -1,0 +1,26 @@
+{
+  "name": "GurukulSetu",
+  "short_name": "GurukulSetu",
+  "description": "GurukulSetu - Seekho. Badho. Safal Bano.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#10192E",
+  "background_color": "#F5F7FC",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

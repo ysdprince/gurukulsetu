@@ -1,0 +1,28 @@
+{
+  "name": "gurukulsetu-lms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GurukulSetu - Private Multi-Platform Learning Management System",
+  "workspaces": [
+    "packages/shared",
+    "backend",
+    "apps/student",
+    "apps/admin"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:student": "npm run dev --workspace=apps/student",
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "build:shared": "npm run build --workspace=packages/shared",
+    "build:backend": "npm run build --workspace=backend",
+    "build:student": "npm run build --workspace=apps/student",
+    "build:admin": "npm run build --workspace=apps/admin",
+    "build": "npm run build:shared && npm run build:backend && npm run build:student && npm run build:admin",
+    "migrate": "npm run migrate --workspace=backend",
+    "seed": "npm run seed --workspace=backend",
+    "test": "npm test --workspace=backend"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
